@@ -1,6 +1,6 @@
 # Afinia Label na Macu · L801 Studio
 
-[English](../README.md)
+[Strona projektu](https://afinia-label-mac.pages.dev) · [English](../README.md)
 
 Na co dzień pracuję na Macu z procesorem Apple Silicon. Tylko do drukowania etykiet na Afinia L801 musiałem uruchamiać drugi laptop z Windowsem. Nie znalazłem sterownika dla mojego Maca, więc powstało L801 Studio.
 

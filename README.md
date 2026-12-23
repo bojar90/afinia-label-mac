@@ -1,6 +1,6 @@
 # Afinia Label on Mac · L801 Studio
 
-[Po polsku](docs/README.pl.md) · [First print](#first-print) · [Other Afinia printers](#other-afinia-printers)
+[Project page](https://afinia-label-mac.pages.dev) · [Po polsku](docs/README.pl.md) · [First print](#first-print) · [Other Afinia printers](#other-afinia-printers)
 
 I work on a Mac with Apple silicon. I kept a Windows laptop around for one reason — printing labels on an Afinia L801. I couldn't find a Mac driver for my setup, so I built a small application that sends PDF labels straight to the printer over Ethernet.
 
