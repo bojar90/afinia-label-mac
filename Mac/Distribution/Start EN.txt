@@ -1,0 +1,13 @@
+L801 Studio 0.7  |  Test build for macOS 14 or later
+
+For the Afinia L801 on a local network. Apple silicon and Intel builds are included. Tested on Apple silicon. This independent app prints PDFs directly. It does not install a system printer.
+
+1. Drag L801 Studio to Applications, then launch it from Applications. This test build has no Developer ID signature or Apple notarization. macOS may block it. See Apple's guidance at https://support.apple.com/en-us/102445.
+
+2. Use the language picker to choose English or Polish. In Setup, open the Afinia link and download “L801 Driver & Firmware — All files v16.2.2” from https://afinialabel.com/product-support/l801-support/. Review the manufacturer's terms. Choose Import ZIP or folder and select the downloaded ZIP or its extracted folder. The app reads five print profiles locally. You do not need to run an installer or update firmware.
+
+3. Connect the printer by Ethernet and join the same local network on the Mac. Enter the printer's local IPv4 address. Allow local network access if prompted. Click Check, verify the displayed printer ID, enter a name and choose Add and select. Use the gear button to manage printers later.
+
+4. Select the loaded label size and media profile. Start with Test print and confirm one label. Check the edges before printing a batch. New installations start with zero offsets.
+
+If the printer is unavailable, check the address and printer panel. The app requires the L801 status page over HTTP and direct printing over TCP port 9100. After an interrupted transmission, check the printer before retrying.

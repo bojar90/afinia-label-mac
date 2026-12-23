@@ -1,0 +1,13 @@
+L801 Studio 0.7  |  Wersja testowa na macOS 14 i nowsze
+
+Dla drukarki Afinia L801 w sieci lokalnej. Pakiet zawiera wersje dla Apple Silicon i Intela. Testy wykonano na Apple Silicon. To niezależna aplikacja do drukowania PDF-ów. Nie dodaje kolejki systemowej.
+
+1. Przeciągnij L801 Studio do folderu Aplikacje i stamtąd uruchom program. Ta wersja testowa nie ma podpisu Developer ID ani notaryzacji Apple. macOS może zablokować uruchomienie. Informacje Apple znajdziesz na https://support.apple.com/pl-pl/102445.
+
+2. Wybierz język polski albo angielski. W konfiguracji kliknij odnośnik do Afinia i pobierz „L801 Driver & Firmware — All files v16.2.2” ze strony https://afinialabel.com/product-support/l801-support/. Zapoznaj się z warunkami producenta. Wybierz „Importuj ZIP lub folder” i wskaż pobrane archiwum lub rozpakowany katalog. Program odczyta pięć profili lokalnie. Instalacja sterownika Windows i aktualizacja firmware nie są potrzebne.
+
+3. Podłącz drukarkę przez Ethernet. Mac powinien być w tej samej sieci. Podaj lokalny adres IPv4 drukarki. Jeśli system zapyta, zezwól na dostęp do sieci lokalnej. Kliknij „Sprawdź”, zweryfikuj identyfikator, podaj nazwę i wybierz „Dodaj i wybierz”. Do konfiguracji wrócisz przez ikonę koła zębatego.
+
+4. Wybierz rozmiar założonej rolki i profil. Kliknij „Wydruk próbny” i potwierdź jedną etykietę. Sprawdź krawędzie przed drukowaniem serii. Nowe instalacje startują z zerowymi przesunięciami.
+
+W przypadku problemów sprawdź adres i panel drukarki. Potrzebny jest dostęp do strony stanu L801 przez HTTP i do portu TCP 9100. Po przerwaniu transmisji sprawdź urządzenie przed kolejną próbą.
